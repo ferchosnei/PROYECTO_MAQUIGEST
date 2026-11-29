@@ -9,9 +9,10 @@ Haz clic en el siguiente enlace para revisar las hojas de cálculo interactivas 
 
 ---
 
+
 ## 📁 Estructura del Proyecto
-* *_docs_/*: Documentación por trimestres (SRS IEEE 830, épicas e historias de usuario).
-* *backend/*: Lógica del servidor y API.
-* *database/*: Scripts y modelado de base de datos.
-* *frontend_web/*: Interfaz web del sistema.
-* *frontend_mobile/*: Aplicación móvil.
+* **[`_docs_/`](./_docs_)**: Documentación por trimestres (SRS IEEE 830, épicas e historias de usuario).
+* **[`backend/`](./backend)**: Lógica del servidor y API.
+* **[`database/`](./database)**: Scripts y modelado de base de datos.
+* **[`frontend_web/`](./frontend_web)**: Interfaz web del sistema.
+* **[`frontend_mobile/`](./frontend_mobile)**: Aplicación móvil.
